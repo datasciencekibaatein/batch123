@@ -1,0 +1,27 @@
+Low level programming language(c,c++,fortan)
+High level programming language(java,python, swift, golang, rust)
+
+Python high level programming language.
+
+- wide community of developer
+- to much documentation
+- too easy to write code
+- wide pool of libraries.
+- syntax is too easy
+
+
+
+compiler/interpreter- converts you instruction into instructions which machine could understand
+
+user-> python code-> interpreter-> machine understandable code-> output..
+
+
+
+- variable & datatype
+- operators
+- conditional statement
+- inbuilt datastructure
+- iterative statements
+- functions userdefined functions
+- inbuilt string functions, map, reduce, filter
+- exception handling
